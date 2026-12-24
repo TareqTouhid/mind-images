@@ -1,0 +1,97 @@
+<div class="root">
+
+<header class="bar"><span></span><a class="live close" id="close" href="/" aria-label="Close"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M2 2l10 10M12 2L2 12"/></svg></a></header>
+<div class="prog" id="prog"></div>
+<div class="dock"><a class="live primary" href="https://www.behance.net/gallery/259383185/IoT-Pond-Monitoring-with-Early-Alerts-for-Fish-Farmers?platform=direct" id="full" target="_blank" rel="noopener noreferrer">View full case study</a><a class="live" href="https://finsight-simulator.vercel.app" target="_blank" rel="noopener">View live demo</a></div>
+
+
+<div class="sc" id="sc" tabindex="-1"><div class="pin" id="pin">
+ <div class="stage" id="stage">
+  <div class="track" id="track">
+
+   <!-- 01 OPENING -->
+   <section class="panel p1" data-n="01">
+     <div class="ghost layer" data-speed=".6" style="left:2vw;top:8vh">01</div>
+     <div class="txt layer" data-speed=".85">
+       <div class="label">Project overview</div>
+       <h1 class="h2">A pond monitor where silence is never safe.</h1>
+       <p style="max-width:34em">Fish farms put sensors in their ponds to track water quality. FinSight turns those readings into a clear status for every pond, with an admin dashboard for the team and a Bangla and English app, with voice messages, for the farmer.</p>
+       <div class="meta">
+         <div><b>Users</b><span>Farmers · Admins</span></div>
+         <div><b>Languages</b><span>Bangla · English</span></div>
+         <div><b>Status</b><span>Working simulator</span></div>
+       </div>
+     </div>
+   </section>
+
+   <!-- 02 PROBLEM -->
+   <section class="panel p2" data-n="02" style="width:120vw">
+     <div class="ghost layer" data-speed=".6" style="left:6vw;top:6vh">02</div>
+     <div class="stmt layer" data-speed=".8">
+       <div class="label">Context and problem</div>
+       <h2 class="h2">Sensors give farmers numbers, not decisions.</h2>
+       <p style="max-width:30em">Worse, a sensor that goes quiet can look the same as a pond that is fine.</p>
+     </div>
+   </section>
+
+   <!-- 03 INVESTIGATION -->
+   <section class="panel p3" data-n="03" style="width:200vw">
+     <div class="ghost layer" data-speed=".6" style="left:4vw;top:8vh">03</div>
+     <div class="lead layer" data-speed=".85">
+       <div class="label">The investigation</div>
+       <h2 class="h2">One set of data, three needs.</h2>
+       <p>Farmers, admins and the system each need something different from the same data.</p>
+     </div>
+     <div class="ctx layer" data-speed=".95" style="width:min(26vw,380px);display:grid;gap:var(--sp-5)">
+       <div class="who"><b>Farmers</b><span>A plain instruction in Bangla.</span></div>
+       <div class="who"><b>Admins</b><span>Every pond, device and alert at once.</span></div>
+       <div class="who"><b>The system</b><span>One answer about each pond’s state.</span></div>
+     </div>
+     <div class="mid layer" data-speed="1.15"><div><div class="pic eq"><img src="/cs/finsight/i1.webp" alt="Admin dashboard, Ponds"></div><div class="cap">The admin dashboard</div></div></div>
+     <div class="mid layer" data-speed="1.2"><div><div class="pic eq"><img src="/cs/finsight/i2.webp" alt="Farmer app, My ponds"></div><div class="cap">The farmer app</div></div></div>
+   </section>
+
+   <!-- 04 THINKING -->
+   <section class="panel p4" data-n="04">
+     <div class="ghost layer" data-speed=".6" style="left:4vw;top:8vh">04</div>
+     <div class="lead layer" data-speed=".85">
+       <div class="label">The thinking</div>
+       <h2 class="h2 fade" id="t4h">Why this solution?</h2>
+       <p class="fade" id="t4p">Five decisions shaped the product.</p>
+     </div>
+     <div class="cards layer" data-speed="1.05" id="cards"></div>
+   </section>
+
+   <!-- 05 EXECUTION -->
+   <section class="panel p5" data-n="05" style="width:250vw">
+     <div class="ghost layer" data-speed=".6" style="left:4vw;top:8vh">05</div>
+     <div class="lead layer" data-speed=".85">
+       <div class="label">The execution</div>
+       <h2 class="h2">An admin dashboard and a farmer app.</h2>
+       <p class="fade" id="t5p">The admin dashboard shows every pond, device and alert. The farmer app speaks Bangla and English, with voice messages.</p>
+     </div>
+     <div class="shots layer" data-speed="1.2">
+       <div><div class="pic eq5"><img src="/cs/finsight/i3.webp" alt="Pond summary cards"></div><div class="cap">Pond summary</div></div>
+       <div><div class="pic eq5"><img src="/cs/finsight/i4.webp" alt="Water quality trend"></div><div class="cap">Water quality trend</div></div>
+       <div><div class="pic eq5"><img src="/cs/finsight/i5.webp" alt="Pond status map"></div><div class="cap">Pond status</div></div>
+       <div><div class="pic eq5"><img src="/cs/finsight/i6.webp" alt="pH readings"></div><div class="cap">pH readings</div></div>
+     </div>
+   </section>
+
+   <!-- 06 OUTCOME -->
+   <section class="panel p6" data-n="06">
+     <div class="ghost layer" data-speed=".6" style="left:4vw;top:8vh">06</div>
+     <div class="lead layer" data-speed=".85">
+       <div class="label">Validation and impact</div>
+       <h2 class="h2">A working simulator, not yet a validated product.</h2>
+       <p>It has not been validated with farmers or fisheries experts. Species limits still need expert review, and the Bangla needs a native review. A farmer pilot is the real test.</p>
+     </div>
+     <div class="nums layer" data-speed="1.05" style="min-width:34vw">
+       <div class="num"><strong>4</strong><span>Automated check suites: sync, audit, voice and messages</span></div>
+       <div class="num"><strong>14 of 31</strong><span>Messages still without a trigger or recording. The engine is ahead of the content.</span></div>
+     </div>
+   </section>
+
+  </div>
+ </div>
+</div></div></div>

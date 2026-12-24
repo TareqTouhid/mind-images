@@ -1,0 +1,104 @@
+<div class="root">
+
+<header class="bar"><span></span><a class="live close" id="close" href="/" aria-label="Close"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M2 2l10 10M12 2L2 12"/></svg></a></header>
+<div class="prog" id="prog"></div>
+<div class="dock"><a class="live primary" href="https://www.behance.net/gallery/258871357/Making-Waiting-Times-More-Predictable-for-Patients?platform=direct" id="full" target="_blank" rel="noopener noreferrer">View full case study</a><a class="live" href="https://timecrimes.vercel.app/simulation" target="_blank" rel="noopener">View live demo</a></div>
+
+
+<div class="sc" id="sc" tabindex="-1"><div class="pin" id="pin">
+ <div class="stage" id="stage">
+  <div class="track" id="track">
+
+   <!-- 01 OPENING -->
+   <section class="panel p1" data-n="01">
+     <div class="ghost layer" data-speed=".6" style="left:2vw;top:8vh">01</div>
+     <div class="txt layer" data-speed=".85">
+       <div class="label">Project overview</div>
+       <h1 class="h2">A connected system for a more predictable waiting experience.</h1>
+       <p style="max-width:34em">Time Crimes is a digital outpatient queue management system designed to help patients understand when they are likely to be seen by their doctor. It transforms the familiar paper-based consultation workflow into a connected digital experience, helping patients stay informed while giving hospital assistants a structured way to manage the consultation session.</p>
+       <div class="meta">
+         <div><b>Role</b><span>Product designer · Design engineer</span></div>
+         <div><b>Scope</b><span>4 interconnected web applications</span></div>
+         <div><b>Users</b><span>Doctor’s assistants · Patients<br>Hospital admins · Super admin</span></div>
+         <div><b>Status</b><span>Functional MVP</span></div>
+       </div>
+     </div>
+   </section>
+
+   <!-- 02 CHALLENGE -->
+   <section class="panel p2" data-n="02">
+     <div class="ghost layer" data-speed=".6" style="left:6vw;top:6vh">02</div>
+     <div class="stmt layer" data-speed=".8">
+       <div class="label">Context and problem</div>
+       <h2 class="h2">The doctor’s real start differs from the posted hours by hours.</h2>
+       <p style="max-width:30em">Private outpatient chambers in Bangladesh. Patients book a serial number against posted hours, and nobody can tell serial 23 when to come. So patients arrive early and wait.</p>
+     </div>
+     <div class="mid layer" data-speed="1.2"><div class="pic" style="width:min(56vw,860px)"><img src="/cs/timecrimes/i1.webp" alt="The waiting area"></div><div class="cap">The waiting area</div></div>
+     <div class="ctx layer" data-speed=".9">
+       <div class="who"><b>Patients</b><span>Book a serial number against posted hours.</span></div>
+       <div class="who"><b>Assistants</b><span>Run the desk.</span></div>
+       <div class="who"><b>Hospital staff</b><span>Run the clinic.</span></div>
+       <div class="who"><b>Platform team</b><span>Looks after hospitals.</span></div>
+     </div>
+   </section>
+
+   <!-- 03 INVESTIGATION -->
+   <section class="panel p3" data-n="03">
+     <div class="ghost layer" data-speed=".6" style="left:4vw;top:8vh">03</div>
+     <div class="lead layer" data-speed=".85">
+       <div class="label">The investigation</div>
+       <h2 class="h2">Understanding the system first.</h2>
+       <p>Before drawing anything I replayed 313 recorded sessions and 13,005 visits (9 doctors, 26 April to 15 June 2025) to see which estimates beat simpler ones.</p>
+     </div>
+     <div class="nums layer" data-speed="1.1">
+       <div class="num"><strong>13,005</strong><span>Recorded visits</span></div>
+       <div class="num"><strong>313</strong><span>Recorded sessions</span></div>
+       <div class="num"><strong>9</strong><span>Doctors</span></div>
+       <div class="num"><strong>4</strong><span>Views, one per role</span></div>
+     </div>
+   </section>
+
+   <!-- 04 THINKING (lens switch) -->
+   <section class="panel p4" data-n="04">
+     <div class="ghost layer" data-speed=".6" style="left:4vw;top:8vh">04</div>
+     <div class="lead layer" data-speed=".85">
+       <div class="label">The thinking</div>
+       <h2 class="h2 fade" id="t4h">Why this solution?</h2>
+       <p class="fade" id="t4p">Three decisions shaped the product. Each one trades something off.</p>
+     </div>
+     <div class="cards layer" data-speed="1.05" id="cards"></div>
+   </section>
+
+   <!-- 05 EXECUTION -->
+   <section class="panel p5" data-n="05">
+     <div class="ghost layer" data-speed=".6" style="left:4vw;top:8vh">05</div>
+     <div class="lead layer" data-speed=".85">
+       <div class="label">The execution</div>
+       <h2 class="h2">One system. Several connected experiences.</h2>
+       <p class="fade" id="t5p">A patient app that shows when to arrive, and an assistant app where one slide per patient is the only input. Hospital admin and platform admin panels sit on top of them.</p>
+     </div>
+     <div class="shots layer" data-speed="1.2">
+       <div><div class="pic" style="width:min(40vw,680px)"><img src="/cs/timecrimes/i2.webp" alt="Hospital admin panel"></div><div class="cap">Hospital admin panel</div></div>
+       <div><div class="pic" style="width:min(40vw,680px)"><img src="/cs/timecrimes/i3.webp" alt="Super admin panel"></div><div class="cap">Super admin panel</div></div>
+       <div><div class="pic" style="width:min(17vw,260px)"><img src="/cs/timecrimes/i4.webp" alt="Patient app"></div><div class="cap">Patient app</div></div>
+       <div><div class="pic" style="width:min(17vw,260px)"><img src="/cs/timecrimes/i5.webp" alt="Assistant app"></div><div class="cap">Assistant app</div></div>
+     </div>
+   </section>
+
+   <!-- 06 OUTCOME -->
+   <section class="panel p6" data-n="06">
+     <div class="ghost layer" data-speed=".6" style="left:4vw;top:8vh">06</div>
+     <div class="lead layer" data-speed=".85">
+       <div class="label">Validation and impact</div>
+       <h2 class="h2">From an idea to a testable product.</h2>
+       <p>A working simulator, a paper-ready evidence trail and one honest limit. The next step is a before-and-after study at a real hospital.</p>
+     </div>
+     <div class="nums layer" data-speed="1.05" style="min-width:34vw">
+       <div class="num"><strong>44 min</strong><span>Average error of the booked time on held-out days, against 83 for posted hours</span></div>
+       <div class="num"><strong>~55%</strong><span>Lower live-time error with a simple regression than our current rule</span></div>
+     </div>
+   </section>
+
+  </div>
+ </div>
+</div></div></div>

@@ -1,0 +1,222 @@
+<div class="root">
+
+<header class="bar"><span></span><a class="live close" id="close" href="/" aria-label="Close"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M2 2l10 10M12 2L2 12"/></svg></a></header>
+<div class="prog" id="prog"></div>
+<div class="dock"><a class="live primary" href="https://www.behance.net/gallery/259903747/Simplifying-the-Student-Recruitment-Workflow-for-Agent?platform=direct" id="full" target="_blank" rel="noopener noreferrer">View full case study</a><a class="live" href="https://pen-recruitment.vercel.app/" target="_blank" rel="noopener">View live demo</a></div>
+
+
+<div class="sc" id="sc" tabindex="-1"><div class="pin" id="pin">
+ <div class="stage" id="stage">
+  <div class="track" id="track">
+
+   <!-- 01 OPENING -->
+   <section class="panel p1" data-n="01">
+     <div class="ghost layer" data-speed=".6" style="left:2vw;top:8vh">01</div>
+     <div class="txt layer" data-speed=".85">
+       <div class="label">Project overview</div>
+       <h1 class="h2">One clear next step for every student.</h1>
+       <p style="max-width:34em">A recruitment workspace for agents handling many students. It began as a design assessment, a brief of about five hours, which I then developed into a working app. The company is anonymised and every student is fictional.</p>
+       <div class="meta">
+         <div><b>Role</b><span>Product designer</span></div><div><b>Users</b><span>Recruitment agents</span></div><div><b>Constraints</b><span>5 hours · $2 AI budget</span></div><div><b>Design system</b><span>Carbon-inspired</span></div>
+         <div><b>Built with</b><span>React · TypeScript · Express · SQLite</span></div>
+         <div><b>Status</b><span>Working prototype</span></div>
+         <div><b>Testing</b><span>Not yet tested with agents</span></div>
+       </div>
+     </div>
+   </section>
+
+
+   <!-- THE BRIEF -->
+   <section class="panel p4" data-n="02" style="width:200vw">
+     <div class="ghost layer" data-speed=".6" style="left:4vw;top:8vh">02</div>
+     <div class="lead layer" data-speed=".85">
+       <div class="label">The brief</div>
+       <h2 class="h2">Speed. Accuracy. Confidence.</h2>
+       <p>Agents switch between many students all day, often while speaking with one. They need to scan a profile in seconds and know what to do next. The brief had three problems.</p>
+     </div>
+     <div class="cards layer" data-speed="1.05"><article class="card"><div class="n">01 · Problem</div><h3>Weak visual hierarchy.</h3><p>Required, filled and empty fields have similar visual weight, so it is hard to see what needs attention.</p></article><article class="card"><div class="n">02 · Problem</div><h3>Duplicate information.</h3><p>Student information appears in both the sidebar and the editable form, creating uncertainty about which is correct.</p></article><article class="card"><div class="n">03 · Problem</div><h3>Fragmented navigation.</h3><p>Nine navigation categories separate student information without showing which sections are complete.</p></article></div>
+   </section>
+
+   <!-- 02 PROBLEM -->
+   <section class="panel p2" data-n="03" style="width:200vw">
+     <div class="ghost layer" data-speed=".6" style="left:6vw;top:6vh">03</div>
+     <div class="stmt layer" data-speed=".8">
+       <div class="label">Context and problem</div>
+       <h2 class="h2">“In progress” told agents nothing.</h2>
+       <p style="max-width:32em">A recruitment agent collects a student’s details and documents, checks them, and then moves the student on to course matching. Agents handle many students at once and switch between them all day. They need to scan a profile, see what is missing, and move on.</p>
+     </div>
+     <div class="ctx layer" data-speed=".95" style="width:min(30vw,440px);display:grid;gap:var(--sp-5)">
+       <div class="who"><b>Same status everywhere</b><span>Every row in the list said “In progress”, so nothing said who to open first.</span></div>
+       <div class="who"><b>Conflicting phone numbers</b><span>The list and the profile showed different numbers for the same student.</span></div>
+       <div class="who"><b>Identical buttons</b><span>Save, Save &amp; Next and Convert looked the same, and nothing said what Convert needed.</span></div>
+     </div>
+   </section>
+
+   <!-- 03 INVESTIGATION -->
+   <section class="panel p3" data-n="04" style="width:200vw">
+     <div class="ghost layer" data-speed=".6" style="left:4vw;top:8vh">04</div>
+     <div class="lead layer" data-speed=".85">
+       <div class="label">The investigation</div>
+       <h2 class="h2">A screen audit, not user research.</h2>
+       <p>I audited the two existing screens, the student list and the student profile. I did not interview or observe agents.</p>
+     </div>
+     <div class="ctx layer" data-speed=".95" style="width:min(32vw,480px);display:grid;gap:var(--sp-5)">
+       <div class="who"><b>The brief named</b><span>Weak hierarchy, duplicate information and nine unlabelled tabs.</span></div>
+       <div class="who"><b>The audit also showed</b><span>The two screens disagreed with each other, which the brief had not mentioned.</span></div>
+     </div>
+   </section>
+
+
+   <!-- ASSUMPTIONS -->
+   <section class="panel p4" data-n="05" style="width:200vw">
+     <div class="ghost layer" data-speed=".6" style="left:4vw;top:8vh">05</div>
+     <div class="lead layer" data-speed=".85">
+       <div class="label">The assumptions</div>
+       <h2 class="h2">Who enters the data?</h2>
+       <p>The brief does not say who fills in the profile first, so I wrote down three assumptions and their trade-offs.</p>
+     </div>
+     <div class="cards layer" data-speed="1.05"><article class="card"><div class="n">01 · Assumption</div><h3>Agent-led.</h3><p>The agent collects information, uploads documents and verifies the completed profile.</p><div class="rej"><b>Trade-off</b><span>More control during conversations, but a higher administrative workload.</span></div></article><article class="card"><div class="n">02 · Assumption</div><h3>Student-led.</h3><p>Students complete the profile and upload documents. Agents review submissions and make decisions.</p><div class="rej"><b>Trade-off</b><span>Less agent data entry, but corrections may need extra communication.</span></div></article><article class="card"><div class="n">03 · Assumption · Selected</div><h3>Agent-assisted.</h3><p>Students give initial information and authorised agents complete or correct it during a conversation. I kept agent editing because the brief requires conflict resolution and simultaneous editing.</p><div class="rej"><b>Trade-off</b><span>More flexibility, but it needs clear editing permissions and data ownership.</span></div></article></div>
+   </section>
+
+   <!-- 04 THINKING -->
+   <section class="panel p4" data-n="06" style="width:200vw">
+     <div class="ghost layer" data-speed=".6" style="left:4vw;top:8vh">06</div>
+     <div class="lead layer" data-speed=".85">
+       <div class="label">The thinking</div>
+       <h2 class="h2">Why this solution?</h2>
+       <p>Three decisions shaped the product.</p>
+     </div>
+     <div class="cards layer" data-speed="1.05">
+       <article class="card"><div class="n">01 · Decision</div><h3>Ready is a rule, not a percentage.</h3><p>A profile can look nearly complete and still hold the wrong date of birth.</p><div class="rej"><b>Rejected</b><span>A completion bar.</span></div></article>
+       <article class="card"><div class="n">02 · Decision</div><h3>One page over nine tabs.</h3><p>The agent keeps context while collecting and checking. The cost is length, so section links and an outstanding-issues list that jumps to each field keep it manageable.</p><div class="rej"><b>Rejected</b><span>Separate tabs.</span></div></article>
+       <article class="card"><div class="n">03 · Decision</div><h3>Lock the field, not the profile.</h3><p>A colleague’s edit should not stop all other work on that student.</p><div class="rej"><b>Rejected</b><span>Locking the whole record.</span></div></article>
+     </div>
+   </section>
+
+
+   <!-- EXPLORATION -->
+   <section class="panel p5" data-n="07" style="width:260vw">
+     <div class="ghost layer" data-speed=".6" style="left:4vw;top:8vh">07</div>
+     <div class="lead layer" data-speed=".85">
+       <div class="label">Exploring and refining</div>
+       <h2 class="h2">Two directions, one decision.</h2>
+       <p>I gave AI the brief, Carbon Design System and my first design decisions. We explored alternatives together. I judged the proposals and chose the direction.</p>
+     </div>
+     <div class="shots layer" data-speed="1.15" style="align-items:center;gap:3vw"><div><div class="pic eq5" style="height:min(46vh,430px);width:auto"><img src="/cs/pen/i1.webp" alt="Direction A, profile-first" style="height:100%;width:auto"></div><div class="cap">Direction A · Profile-first · selected</div></div><div><div class="pic eq5" style="height:min(46vh,430px);width:auto"><img src="/cs/pen/i2.webp" alt="Direction B, issues-first" style="height:100%;width:auto"></div><div class="cap">Direction B · Issues-first</div></div><div class="cards" style="margin:0"><article class="card" style="width:min(26vw,380px)"><div class="n">My decision</div><h3>Direction A, with B’s issues panel.</h3><p>Agents need the complete student profile during conversations. I took the outstanding-issues panel from Direction B so unresolved requirements are easier to find.</p></article></div></div>
+   </section>
+
+   <!-- PROBLEMS AND ALTERNATIVES -->
+   <section class="panel p4" data-n="08" style="width:200vw">
+     <div class="ghost layer" data-speed=".6" style="left:4vw;top:8vh">08</div>
+     <div class="lead layer" data-speed=".85">
+       <div class="label">Problems in the brief</div>
+       <h2 class="h2">Three problems, three alternatives.</h2>
+       <p>Each problem had an alternative on the table. Each choice has a cost, and the cost is written down.</p>
+     </div>
+     <div class="cards layer" data-speed="1.05">
+       <article class="card"><div class="n">Speed</div><h3>Tabs with completion indicators.</h3><p>Alternative considered.</p><div class="rej"><b>Selected</b><span>Continuous workspace: less switching, longer page.</span></div></article>
+       <article class="card"><div class="n">Accuracy</div><h3>Manual entry with validation.</h3><p>Alternative considered.</p><div class="rej"><b>Selected</b><span>Document-first evidence review: less re-entry, extraction needs validation.</span></div></article>
+       <article class="card"><div class="n">Confidence</div><h3>Completion percentage.</h3><p>Alternative considered.</p><div class="rej"><b>Selected</b><span>Category statuses and issues: actionable blockers, consistent rules required.</span></div></article>
+     </div>
+   </section>
+
+   <!-- REFINEMENT -->
+   <section class="panel p4" data-n="09" style="width:260vw">
+     <div class="ghost layer" data-speed=".6" style="left:4vw;top:8vh">09</div>
+     <div class="lead layer" data-speed=".85">
+       <div class="label">My refinement</div>
+       <h2 class="h2">From the first proposal to the refined one.</h2>
+       <p>Five hours and a $2 AI budget. I gave detailed instructions upfront and asked for targeted refinements instead of generating new designs again and again. AI helped with exploration and implementation, and the design decisions stayed mine.</p>
+     </div>
+     <div class="cards layer" data-speed="1.05">
+       <article class="card"><div class="n">Refinement 01</div><h3>One message, highlighted problems.</h3><p>Earlier AI-assisted proposal: excessive badges and repeated warnings.</p></article>
+       <article class="card"><div class="n">Refinement 02</div><h3>Standard dimensions, states and Review.</h3><p>Earlier proposal: inconsistent cards and review actions.</p></article>
+       <article class="card"><div class="n">Refinement 03</div><h3>Autosave, clickable rows, active section.</h3><p>Earlier proposal: manual save and redundant navigation.</p></article>
+       <article class="card"><div class="n">Refinement 04</div><h3>No duplication, tighter spacing.</h3><p>Earlier proposal: repeated content and excessive gaps.</p></article>
+     </div>
+   </section>
+
+   <!-- 05 SOLUTION -->
+   <section class="panel p5" data-n="10" style="width:260vw">
+     <div class="ghost layer" data-speed=".6" style="left:4vw;top:8vh">10</div>
+     <div class="lead layer" data-speed=".85">
+       <div class="label">The execution</div>
+       <h2 class="h2">A queue, a profile, and a way to settle conflicts.</h2>
+     </div>
+     <div class="ctx layer" data-speed="1" style="width:min(40vw,600px);display:grid;gap:var(--sp-5)">
+       <div class="who"><b>Queue</b><span>The agent sees deadlines, missing information and readiness before opening anyone. An unknown deadline shows as a dash, not a guess.</span></div>
+       <div class="who"><b>Profile</b><span>Four sections: Documents, Personal &amp; contact, Education &amp; experience, and Passport. Each value has one editable copy.</span></div>
+       <div class="who"><b>Conflict review</b><span>When dates of birth disagree, the agent sees the sources side by side and picks one with a reason. The original records stay on file, and an unresolved conflict blocks conversion.</span></div>
+     </div>
+     <div class="shots layer" data-speed="1.15"><div><div class="pic eq5" style="height:min(44vh,400px)"><img src="/cs/pen/i3.webp" alt="Student work queue"></div><div class="cap">The work queue</div></div><div><div class="pic eq5" style="height:min(44vh,400px)"><img src="/cs/pen/i4.webp" alt="Student profile"></div><div class="cap">The student profile</div></div></div>
+   </section>
+
+
+   <!-- HARD CASES -->
+   <section class="panel p5" data-n="11" style="width:240vw">
+     <div class="ghost layer" data-speed=".6" style="left:4vw;top:8vh">11</div>
+     <div class="lead layer" data-speed=".85">
+       <div class="label">The hard cases</div>
+       <h2 class="h2">The cases that needed rules, up close.</h2>
+       <p>A wrong date of birth, two people in one field, an expiring passport. Each has its own state in the product.</p>
+     </div>
+     <div class="shots layer" data-speed="1.15" style="align-items:center;gap:3vw"><div><div class="pic eq5" style="height:min(14vh,130px);width:auto"><img src="/cs/pen/i5.webp" alt="A field locked by a colleague" style="height:100%;width:auto"></div><div class="cap">A colleague is editing this field</div></div><div><div class="pic eq5" style="height:min(50vh,470px);width:auto"><img src="/cs/pen/i6.webp" alt="Date of birth conflict review" style="height:100%;width:auto"></div><div class="cap">Conflict review, sources side by side</div></div><div><div class="pic eq5" style="height:min(10vh,96px);width:auto"><img src="/cs/pen/i7.webp" alt="Passport expiry warning" style="height:100%;width:auto"></div><div class="cap">Passport expiry warns, it does not block</div></div><div><div class="pic eq5" style="height:min(34vh,320px);width:auto"><img src="/cs/pen/i8.webp" alt="Conversion with passport warning" style="height:100%;width:auto"></div><div class="cap">Conversion shows what remains</div></div></div>
+   </section>
+
+   <!-- 06 ENGINEERING -->
+   <section class="panel p4" data-n="12" style="width:240vw">
+     <div class="ghost layer" data-speed=".6" style="left:4vw;top:8vh">12</div>
+     <div class="lead layer" data-speed=".85">
+       <div class="label">How it is built</div>
+       <h2 class="h2">Two agents must never overwrite each other.</h2>
+       <p>“Ready” had to be something the software could check, so it is rule-based validation, shared as a pure package and re-run on the server at conversion.</p>
+     </div>
+     <div class="cards layer" data-speed="1.05">
+       <article class="card"><div class="n">01 · Implementation</div><h3>Field-level locking.</h3><p>Focusing a field locks it for that agent for 30 seconds, refreshed while they work. The other agent sees who is editing, and every other field stays open.</p></article>
+       <article class="card"><div class="n">02 · Implementation</div><h3>Stale-write rejection.</h3><p>A lock alone is not enough, so the server also refuses a save that would overwrite a colleague’s newer change.</p></article>
+       <article class="card"><div class="n">03 · Implementation</div><h3>One editable copy of each value.</h3><p>No read-only duplicate can drift out of step.</p></article>
+       <article class="card"><div class="n">04 · Implementation</div><h3>A six-state field component.</h3><p>Default, filled, missing, warning, error and disabled share one layout.</p></article>
+     </div>
+   </section>
+
+
+
+   <!-- PALETTE -->
+   <section class="panel p5" data-n="13" style="width:200vw">
+     <div class="ghost layer" data-speed=".6" style="left:4vw;top:8vh">13</div>
+     <div class="lead layer" data-speed=".85">
+       <div class="label">The design system</div>
+       <h2 class="h2">A consistent interaction language.</h2>
+       <p>I used Carbon as the visual foundation for form controls, tables, buttons and status indicators. Six semantic colours carry all the meaning.</p>
+     </div>
+     <div class="shots layer" data-speed="1.15" style="align-items:flex-start;gap:2vw"><div><div style="width:min(11vw,150px);height:min(11vw,150px);background:#0F62FE;border-radius:16px"></div><div class="cap">Primary · #0F62FE</div></div><div><div style="width:min(11vw,150px);height:min(11vw,150px);background:#161616;border-radius:16px"></div><div class="cap">Text · #161616</div></div><div><div style="width:min(11vw,150px);height:min(11vw,150px);background:#F4F4F4;border-radius:16px"></div><div class="cap">Surface · #F4F4F4</div></div><div><div style="width:min(11vw,150px);height:min(11vw,150px);background:#198038;border-radius:16px"></div><div class="cap">Success · #198038</div></div><div><div style="width:min(11vw,150px);height:min(11vw,150px);background:#F1C21B;border-radius:16px"></div><div class="cap">Warning · #F1C21B</div></div><div><div style="width:min(11vw,150px);height:min(11vw,150px);background:#DA1E28;border-radius:16px"></div><div class="cap">Error · #DA1E28</div></div></div>
+   </section>
+
+   <!-- COMPONENTS -->
+   <section class="panel p5" data-n="14" style="width:260vw">
+     <div class="ghost layer" data-speed=".6" style="left:4vw;top:8vh">14</div>
+     <div class="lead layer" data-speed=".85">
+       <div class="label">The components</div>
+       <h2 class="h2">Every state has a design.</h2>
+       <p>Default, filled, missing, warning, error and disabled share one layout, so a state is never a surprise.</p>
+     </div>
+     <div class="shots layer" data-speed="1.15" style="align-items:center;gap:3vw"><div><div class="pic eq5" style="height:min(60vh,560px);width:auto"><img src="/cs/pen/i9.webp" alt="Document slot, four states" style="height:100%;width:auto"></div><div class="cap">Document slot, four states</div></div><div><div class="pic eq5" style="height:min(60vh,560px);width:auto"><img src="/cs/pen/i10.webp" alt="Button states" style="height:100%;width:auto"></div><div class="cap">Button states</div></div><div><div class="pic eq5" style="height:min(44vh,420px);width:auto"><img src="/cs/pen/i11.webp" alt="Text input states" style="height:100%;width:auto"></div><div class="cap">Text input states</div></div><div><div class="pic eq5" style="height:min(50vh,470px);width:auto"><img src="/cs/pen/i12.webp" alt="Six configured examples" style="height:100%;width:auto"></div><div class="cap">Six configured examples</div></div><div><div class="pic" style="width:min(36vw,560px)"><img src="/cs/pen/i13.webp" alt="Table row"></div><div class="cap">Table row</div></div></div>
+   </section>
+
+   <!-- 07 OUTCOME -->
+   <section class="panel p6" data-n="15" style="width:150vw">
+     <div class="ghost layer" data-speed=".6" style="left:4vw;top:8vh">15</div>
+     <div class="lead layer" data-speed=".85">
+       <div class="label">Validation and impact</div>
+       <h2 class="h2">Not yet tested with agents.</h2>
+       <p>I claim no time savings. I tracked design time with a stopwatch and stayed inside five hours. The final code refinements took a little longer. I did not record token use, so I cannot confirm the $2 budget held. To measure success I would give agents the same tasks on the old and new screens and compare time to convert, missed requirements and decision accuracy.</p>
+     </div>
+     <div class="nums layer" data-speed="1.05" style="min-width:34vw">
+       <div class="num"><strong>9 → 4</strong><span>Tabs became sections</span></div>
+       <div class="num"><strong>5 h</strong><span>Design time, plus 20 to 23 minutes of code refinement</span></div><div class="num"><strong>51</strong><span>Automated tests: 24 on the validation rules and 27 on the API</span></div>
+     </div>
+   </section>
+
+  </div>
+ </div>
+</div></div></div>
